@@ -28,6 +28,7 @@ title: Wiki Index
 - [[Module-7-Teaching-Materials]] - AI-Generated Teaching Materials
 - [[Module-8-Assessment]] - AI-Assisted Assessment
 - [[Module-9-Action-Plan]] - Action Plan, Reflection & 4F Framework
+- [[Teacher-Development-Curricula]] - หลักสูตรพัฒนาครู Kalasin CRAFT AI เฟส 2 จำนวน 5 หลักสูตร (AIPACK Concept, Pedagogical Knowledge, Generative AI Knowledge & Tools, PLC Knowledge, นิเทศ กำกับ ติดตาม หนุนเสริม)
 
 ## References
 
